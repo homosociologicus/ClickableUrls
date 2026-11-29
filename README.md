@@ -1,6 +1,6 @@
 # Clickable URLs
 
-This is a maintained fork of the [original plugin](https://github.com/leonid-shevtsov/ClickableUrls_SublimeText2).
+This is a not-so-well-maintained fork of the [fork](https://github.com/pakhromov/ClickableUrls) of the [original plugin](https://github.com/leonid-shevtsov/ClickableUrls_SublimeText2).
 
 A plugin for [Sublime Text 4](https://www.sublimetext.com/)
 
